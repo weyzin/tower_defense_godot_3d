@@ -1,6 +1,6 @@
-# Grid Garden Defense
+# Grid Garden Defense 3D
 
-Protótipo 2D tower defense para Godot 4.x, inspirado em Plants vs Zombies.
+Protótipo 3D tower defense para Godot 4.x, inspirado em Plants vs Zombies.
 
 ## Como executar
 
@@ -9,7 +9,7 @@ Protótipo 2D tower defense para Godot 4.x, inspirado em Plants vs Zombies.
 3. Selecione o arquivo `project.godot` desta pasta.
 4. Abra o projeto e pressione **F5** para rodar.
 
-O jogo usa apenas GDScript, cenas Godot e placeholders geométricos. Nao ha plugins nem assets pagos.
+O jogo usa apenas GDScript, cenas Godot, meshes 3D simples e assets locais. Nao ha plugins nem assets pagos.
 
 ## Controles
 
@@ -31,7 +31,7 @@ O jogo usa apenas GDScript, cenas Godot e placeholders geométricos. Nao ha plug
 - `scenes/Projectile.tscn`: projetil do defensor basico.
 - `scenes/UI.tscn`: interface do jogo.
 - `scenes/WaveManager.tscn`: gerenciador de ondas.
-- `assets/sprites/`: sprites PNG locais para fundo espacial, tiles, naves, ETs, projetil e icones.
+- `assets/sprites/`: sprites PNG locais para fundo espacial, tiles antigos e icones.
 - `tools/generate_assets.ps1`: gerador dos sprites atuais, util para recriar ou ajustar a arte.
 - `scripts/Balance.gd`: constantes de balanceamento.
 - `scripts/Game.gd`: fluxo principal, grid, recursos, vitoria e derrota.
@@ -50,7 +50,8 @@ O jogo usa apenas GDScript, cenas Godot e placeholders geométricos. Nao ha plug
 - 5 ondas com dificuldade crescente.
 - UI com energia, vida, onda atual, selecao de defensor e mensagens de fim.
 - Bloqueio para energia insuficiente e celula ocupada.
-- Sprites simples com transparencia para personagens, projetil, botoes e tiles do mapa.
+- Tabuleiro, naves, ETs, projeteis e barras de vida em 3D com meshes procedurais simples.
+- Fundo espacial texturizado e camera 3D ortografica inclinada.
 
 ## Melhorias futuras
 

@@ -3,9 +3,17 @@ class_name Balance
 
 const ROW_COUNT := 5
 const COLUMN_COUNT := 9
-const CELL_SIZE := Vector2(96.0, 96.0)
-const CELL_VISUAL_SIZE := Vector2(92.0, 92.0)
-const BOARD_ORIGIN := Vector2(272.0, 128.0)
+
+const CELL_SIZE_3D := 1.45
+const CELL_HEIGHT_3D := 0.08
+const BOARD_ORIGIN_3D := Vector3(-6.6, 0.0, -3.3)
+const UNIT_HEIGHT_3D := 0.55
+const PROJECTILE_HEIGHT_3D := 0.72
+const PROJECTILE_HIT_RADIUS_3D := 0.48
+const ENEMY_BLOCK_DISTANCE_3D := 0.78
+const LEAK_X_3D := -7.55
+const SPAWN_OFFSET_X_3D := 1.05
+const PROJECTILE_LIMIT_OFFSET_X_3D := 1.9
 
 const STARTING_ENERGY := 100
 const ENERGY_GAIN_AMOUNT := 25
@@ -31,5 +39,4 @@ const FAST_ENEMY_DAMAGE := 8
 const FAST_ENEMY_ATTACK_COOLDOWN := 0.85
 
 const PROJECTILE_DAMAGE := 10
-const PROJECTILE_SPEED := 300.0
-const PROJECTILE_HIT_RADIUS := 26.0
+const PROJECTILE_SPEED_3D := 5.2
