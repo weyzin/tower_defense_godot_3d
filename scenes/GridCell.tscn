@@ -1,0 +1,43 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/GridCell.gd" id="1_cell"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_space_a.png" id="2_tile_a"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_space_b.png" id="3_tile_b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cell"]
+size = Vector2(92, 92)
+
+[node name="GridCell" type="Area2D"]
+script = ExtResource("1_cell")
+
+[node name="Visual" type="ColorRect" parent="."]
+offset_left = -46.0
+offset_top = -46.0
+offset_right = 46.0
+offset_bottom = 46.0
+color = Color(0.04, 0.06, 0.15, 1)
+mouse_filter = 2
+
+[node name="TileSprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_tile_a")
+
+[node name="Highlight" type="ColorRect" parent="."]
+visible = false
+offset_left = -46.0
+offset_top = -46.0
+offset_right = 46.0
+offset_bottom = 46.0
+color = Color(1, 1, 1, 0.18)
+mouse_filter = 2
+
+[node name="OccupiedMark" type="ColorRect" parent="."]
+visible = false
+offset_left = -8.0
+offset_top = -42.0
+offset_right = 8.0
+offset_bottom = -26.0
+color = Color(0.1, 0.12, 0.14, 0.75)
+mouse_filter = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_cell")

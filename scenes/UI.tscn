@@ -1,0 +1,118 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/UI.gd" id="1_ui"]
+[ext_resource type="Texture2D" path="res://assets/sprites/button_basic.png" id="2_basic_icon"]
+[ext_resource type="Texture2D" path="res://assets/sprites/button_tank.png" id="3_tank_icon"]
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1_ui")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopBar" type="Panel" parent="Root"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 14.0
+offset_right = 1136.0
+offset_bottom = 72.0
+mouse_filter = 2
+
+[node name="EnergyLabel" type="Label" parent="Root/TopBar"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 17.0
+offset_right = 210.0
+offset_bottom = 42.0
+text = "Energia: 100"
+mouse_filter = 2
+
+[node name="LivesLabel" type="Label" parent="Root/TopBar"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 17.0
+offset_right = 400.0
+offset_bottom = 42.0
+text = "Vida: 5"
+mouse_filter = 2
+
+[node name="WaveLabel" type="Label" parent="Root/TopBar"]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 17.0
+offset_right = 588.0
+offset_bottom = 42.0
+text = "Onda: 0/5"
+mouse_filter = 2
+
+[node name="StatusLabel" type="Label" parent="Root"]
+layout_mode = 0
+offset_left = 620.0
+offset_top = 31.0
+offset_right = 1126.0
+offset_bottom = 60.0
+text = "Selecionado: Nave Laser"
+horizontal_alignment = 2
+mouse_filter = 2
+
+[node name="DefenderPanel" type="Panel" parent="Root"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 86.0
+offset_right = 256.0
+offset_bottom = 696.0
+mouse_filter = 2
+
+[node name="BasicButton" type="Button" parent="Root/DefenderPanel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 18.0
+offset_right = 224.0
+offset_bottom = 88.0
+toggle_mode = true
+text = "Nave Laser\n50 energia"
+icon = ExtResource("2_basic_icon")
+
+[node name="TankButton" type="Button" parent="Root/DefenderPanel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 104.0
+offset_right = 224.0
+offset_bottom = 174.0
+toggle_mode = true
+text = "Nave Escudo\n75 energia"
+icon = ExtResource("3_tank_icon")
+
+[node name="MessagePanel" type="Panel" parent="Root"]
+visible = false
+layout_mode = 0
+offset_left = 384.0
+offset_top = 246.0
+offset_right = 768.0
+offset_bottom = 444.0
+
+[node name="MessageLabel" type="Label" parent="Root/MessagePanel"]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 34.0
+offset_right = 356.0
+offset_bottom = 104.0
+text = "Fim de jogo"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="RestartButton" type="Button" parent="Root/MessagePanel"]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 126.0
+offset_right = 272.0
+offset_bottom = 170.0
+text = "Reiniciar"

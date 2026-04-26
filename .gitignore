@@ -1,0 +1,15 @@
+# Godot local/editor cache
+.godot/
+
+# Godot temporary files
+*.tmp
+*.translation
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local export/build output
+build/
+exports/
